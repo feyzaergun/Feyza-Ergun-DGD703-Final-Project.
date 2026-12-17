@@ -1,0 +1,378 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d49908e9e965420478d8f9b642666f28, type: 3}
+  m_Name: MooncatcherCatalog
+  m_EditorClassIdentifier: 
+  containers:
+  - id: MoonJar
+    nameKey: c_moonjar
+    cost: 0
+    sprite: {fileID: 21300000, guid: 5200f219bd5950e4fbd20eb4474cc090, type: 3}
+    fillSprite: {fileID: 21300000, guid: dbbd8466292d29c42acb5e5f979b4784, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 0.95
+    stickerPos: {x: 0.5, y: 0.38}
+    stickerSize: 0.34
+    hatSize: 0.85
+  - id: JellyJar
+    nameKey: c_jelly
+    cost: 15
+    sprite: {fileID: 21300000, guid: 05dafdb2830587543bd764a3c0d8c349, type: 3}
+    fillSprite: {fileID: 21300000, guid: bb7359711f05c6e4d94041a264e0cbca, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 0.92
+    stickerPos: {x: 0.5, y: 0.33}
+    stickerSize: 0.26
+    hatSize: 0.95
+  - id: ChocoJar
+    nameKey: c_choco
+    cost: 25
+    sprite: {fileID: 21300000, guid: 7059db79a62e9394daf30bac59a4731b, type: 3}
+    fillSprite: {fileID: 21300000, guid: 2be03810155d8484ea0833e40f50dc8b, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 0.92
+    stickerPos: {x: 0.78, y: 0.62}
+    stickerSize: 0.26
+    hatSize: 0.9
+  - id: Basket
+    nameKey: c_basket
+    cost: 35
+    sprite: {fileID: 21300000, guid: db3ed01c9c8001542a556c9beb0028cd, type: 3}
+    fillSprite: {fileID: 21300000, guid: 4ec242341d5b44b4e86e4f0f0405214b, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 0.72
+    stickerPos: {x: 0.5, y: 0.38}
+    stickerSize: 0.34
+    hatSize: 1
+  - id: TeaGlass
+    nameKey: c_tea
+    cost: 40
+    sprite: {fileID: 21300000, guid: 96cb62517af31c142836de1b975ab5f1, type: 3}
+    fillSprite: {fileID: 21300000, guid: 3adbca78071ca7d43bd9bc15021e99c2, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 0.87
+    stickerPos: {x: 0.5, y: 0.32}
+    stickerSize: 0.26
+    hatSize: 0.75
+  - id: BeerMug
+    nameKey: c_beer
+    cost: 50
+    sprite: {fileID: 21300000, guid: bc93a0bfd9ed2be4083b916f0f7608dd, type: 3}
+    fillSprite: {fileID: 21300000, guid: ae26d76081bb2504c8539e8b9811bc37, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 0.84
+    stickerPos: {x: 0.44, y: 0.36}
+    stickerSize: 0.32
+    hatSize: 0.85
+  - id: WineGlass
+    nameKey: c_wine
+    cost: 60
+    sprite: {fileID: 21300000, guid: 728b51d3e43f8ab438d4a3d4ef968eef, type: 3}
+    fillSprite: {fileID: 21300000, guid: 0024cdabccb893f40940f55d9e159861, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 0.88
+    stickerPos: {x: 0.5, y: 0.6}
+    stickerSize: 0.28
+    hatSize: 0.8
+  - id: PotionBottle
+    nameKey: c_potion
+    cost: 75
+    sprite: {fileID: 21300000, guid: d8ee1c7b57f59cf4a8b7b000986e4bf2, type: 3}
+    fillSprite: {fileID: 21300000, guid: 17b34eaa20b1c94488a6d3ccd27e5d3f, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 0.95
+    stickerPos: {x: 0.72, y: 0.5}
+    stickerSize: 0.24
+    hatSize: 0.6
+  - id: PumpkinPail
+    nameKey: c_pumpkin
+    cost: 90
+    sprite: {fileID: 21300000, guid: af020d3714b3c864b85cea10526fb3c5, type: 3}
+    fillSprite: {fileID: 21300000, guid: 8c71054efac4ade4298eb58ed1e44403, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 0.76
+    stickerPos: {x: 0.8, y: 0.2}
+    stickerSize: 0.24
+    hatSize: 0.9
+  hats:
+  - id: none
+    nameKey: h_none
+    cost: 0
+    sprite: {fileID: 0}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 1
+  - id: witch
+    nameKey: h_witch
+    cost: 10
+    sprite: {fileID: 21300000, guid: 29546a401210898458a9a15d87c2f2d1, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 1
+  - id: bow
+    nameKey: h_bow
+    cost: 15
+    sprite: {fileID: 21300000, guid: d665333f25b6b8944863330c45bbba56, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.8
+  - id: cat
+    nameKey: h_cat
+    cost: 20
+    sprite: {fileID: 21300000, guid: 3cfdb50f16f678147b0b56b9af1e09cc, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 1
+  - id: crown
+    nameKey: h_crown
+    cost: 30
+    sprite: {fileID: 21300000, guid: 231da9daaa360ad4cbb2740a2978dc5b, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.85
+  - id: horns
+    nameKey: h_horns
+    cost: 30
+    sprite: {fileID: 21300000, guid: 07b4daecf7c6d504c9c0f0c3e91b6a7b, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.95
+  - id: party
+    nameKey: h_party
+    cost: 40
+    sprite: {fileID: 21300000, guid: b2de79dfddef6be4081dc7769cf3fed3, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.75
+  - id: halo
+    nameKey: h_halo
+    cost: 50
+    sprite: {fileID: 21300000, guid: 4c844179dc77bda42998d1db4c7912d8, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: candle
+    nameKey: h_candle
+    cost: 60
+    sprite: {fileID: 21300000, guid: 83a03ba7e3550f8419559bca227bf71a, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.6
+  stickers:
+  - id: none
+    nameKey: s_none
+    cost: 0
+    sprite: {fileID: 0}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: pumpkin
+    nameKey: s_pumpkin
+    cost: 5
+    sprite: {fileID: 21300000, guid: 43ba7f6a8868ec84d9e9fd9c8c5ac9e6, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: candy
+    nameKey: s_candy
+    cost: 8
+    sprite: {fileID: 21300000, guid: a2a1b9118b566274d8bf154da191b24e, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: star
+    nameKey: s_star
+    cost: 10
+    sprite: {fileID: 21300000, guid: 3755057f4afe6a84e8c5d34d3a872346, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: heart
+    nameKey: s_heart
+    cost: 12
+    sprite: {fileID: 21300000, guid: d5a26991af9c0b84892953debc8479ac, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: skull
+    nameKey: s_skull
+    cost: 15
+    sprite: {fileID: 21300000, guid: 89430de517c679f43bcc75bd953ade16, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: ghost
+    nameKey: s_ghost
+    cost: 18
+    sprite: {fileID: 21300000, guid: 867984379d8b9b74a9d557bf2fa7a56d, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: bat
+    nameKey: s_bat
+    cost: 20
+    sprite: {fileID: 21300000, guid: 6c7294b9b89a02949bd414a9a887c5d1, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: gem
+    nameKey: s_gem
+    cost: 30
+    sprite: {fileID: 21300000, guid: ac99098c6bdf070478cf9adbcdbe7c08, type: 3}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  glows:
+  - id: gold
+    nameKey: g_gold
+    cost: 0
+    sprite: {fileID: 0}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 0.84705883, b: 0.41960785, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: lilac
+    nameKey: g_lilac
+    cost: 10
+    sprite: {fileID: 0}
+    fillSprite: {fileID: 0}
+    color: {r: 0.7882353, g: 0.63529414, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: mint
+    nameKey: g_mint
+    cost: 12
+    sprite: {fileID: 0}
+    fillSprite: {fileID: 0}
+    color: {r: 0.54901963, g: 1, b: 0.81960785, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: pink
+    nameKey: g_pink
+    cost: 15
+    sprite: {fileID: 0}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 0.6117647, b: 0.78431374, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: pumpkin
+    nameKey: g_pumpkin
+    cost: 15
+    sprite: {fileID: 0}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 0.6039216, b: 0.23529412, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: ice
+    nameKey: g_ice
+    cost: 20
+    sprite: {fileID: 0}
+    fillSprite: {fileID: 0}
+    color: {r: 0.61960787, g: 0.9019608, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: blood
+    nameKey: g_blood
+    cost: 25
+    sprite: {fileID: 0}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 0.3019608, b: 0.36862746, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: toxic
+    nameKey: g_toxic
+    cost: 25
+    sprite: {fileID: 0}
+    fillSprite: {fileID: 0}
+    color: {r: 0.6509804, g: 1, b: 0.3019608, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
+  - id: rainbow
+    nameKey: g_rainbow
+    cost: 80
+    sprite: {fileID: 0}
+    fillSprite: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    hatY: 1
+    stickerPos: {x: 0.5, y: 0.4}
+    stickerSize: 0.32
+    hatSize: 0.9
