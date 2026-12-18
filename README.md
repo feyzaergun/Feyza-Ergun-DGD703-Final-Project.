@@ -47,7 +47,7 @@ Mooncatcher is a single-player, portrait 2D arcade game set in a haunted graveya
 | Element | Specification |
 |---|---|
 | Font(s) | Henny Penny Regular (title, headings, countdown; gradient candle → pumpkin with ink outline), Fredoka Bold (everything else) |
-| Colours | `#1A2244` midnight navy (sky), `#5A3489` deep purple (panels), `#F07A1E` pumpkin (buttons), `#FFD45C` candle (values, highlights), `#EFE6D2` bone (text), `#1A1030` ink (outlines) |
+| Colours | 5-colour palette, the same as the Figma style guide: `#170F2B` night ink (sky, outlines), `#30204A` deep purple (panels, dialogs), `#7856A6` lavender (round buttons, accents), `#E69A55` pumpkin (main buttons), `#F5DDA6` moonlight cream (text, values, highlights) |
 | Button style | Pumpkin-shaped buttons with a stem, sprite swap for normal / hover / pressed / disabled, ink outline on labels; round purple icon buttons for quick actions |
 | Panels | Wooden frame (menu) and purple stitched dialog (settings), 9-sliced (`Image Type: Sliced`) |
 | Reference resolution | 1080 × 1920 portrait, Canvas Scaler **Expand**: the whole design always fits, wider screens show more of the background and every element is anchored to the edge it sits near (tested at 1080×1920, 1080×2400, 1536×2048 and 1920×1080) |
