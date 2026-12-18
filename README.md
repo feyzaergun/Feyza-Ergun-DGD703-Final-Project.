@@ -5,7 +5,6 @@
 Name: Feyza Ergün · Student No: 240404015 · GitHub: feyzaergun  
 Unity version: 6000.0.25f1  
 Figma board: [https://www.figma.com/design/ssoc25LJeQgRzFtGi2F2my/Untitled?node-id=0-1&p=f&t=uOKuieawVjg1plMO-0](https://www.figma.com/design/ssoc25LJeQgRzFtGi2F2my/Untitled?node-id=0-1&p=f&t=uOKuieawVjg1plMO-0)  
-Gameplay video: `Video/Feyza-Ergun-Gameplay.mp4` (will be added for the final submission on 24 Dec)  
 
 | Splash | Main Menu (TR) | Customize (TR) | Settings (ES) | Game |
 |:---:|:---:|:---:|:---:|:---:|
@@ -71,7 +70,6 @@ Mooncatcher is a single-player, portrait 2D arcade game set in a haunted graveya
         Music/    Music_SpookyWaltz
         SFX/      SFX_Click, SFX_Hover, SFX_Pop, SFX_Tick, SFX_Whoosh, SFX_Chime
     Docs/Screenshots/   README images
-    Video/              Feyza-Ergun-Gameplay.mp4 (added for the final submission on 24 Dec)
 
 - **Scenes in Build order:** `0 Splash` · `1 MainMenu` · `2 Game`
 - **Naming:** PascalCase, no spaces, no Turkish characters (e.g. `UI_Button_Pumpkin_Normal.png`, `SettingsController.cs`)
@@ -123,14 +121,15 @@ Status: Planned / Wireframed / In Unity / Done
 ## 9. Playtest
 **Before the test:** when I read my own GDD again I saw that the game was too simple: you only caught every moon and there was nothing to decide. So I added hazards (skulls, ghosts, cursed bats) and the Math Spell event before showing it to anyone.
 
-**Testers:** my classmates Zeynep, Miraç, Beyza, Enes and Batuhan played it in class.
+**Testers:** my classmates Zeynep, Miraç, Beyza, Sıla, Enes and Batuhan played it in class.
 
 | Tester | What they liked | What was missing or could be better |
 |---|---|---|
 | Zeynep | She liked the game a lot. | It needed more decoration. |
-| Miraç | – | He showed me many things I could still add. |
+| Miraç | He liked the colours. | He found it not juicy enough and showed me many things I could still add. |
 | Beyza | She found it good enough as it is. | A few more additions would make it more fun, and the music needed more care. |
-| Enes & Batuhan | – | I could add more panels and screens. |
+| Sıla | She liked the visuals a lot. | I should add more effects. |
+| Enes & Batuhan | They found it visually nice. | They wanted more animations, and I could add more panels and screens. |
 
 **What confused them:** one tester did not understand which falling things they had to avoid (skulls, ghosts and bats) and which ones to catch.
 
@@ -139,7 +138,7 @@ Status: Planned / Wireframed / In Unity / Done
 - **Screen shake and language selection:** I saw both in my classmates' projects and added them to Settings (screen shake on/off; English, Turkish and Spanish).
 - **Night / level system:** inspired by the level system I saw in Doruk's game. Each night needs more moons, things fall faster and the Math Spells get harder.
 - **Customization screen:** my own idea after the test. The jar is more fun when you can turn it into a basket, a tea glass or a pumpkin pail, and the new screen makes the UI richer. It also answers "more decoration" and "more panels".
-- **More juice:** more DOTween feedback everywhere (see the Juice List, rows 20–26).
+- **More juice, effects and animations:** Sıla wanted more effects, Miraç found it not juicy enough and Enes & Batuhan wanted more animations, so I added more DOTween feedback everywhere (see the Juice List, rows 20–26).
 - **Music:** after Beyza's feedback I remade the music and sound effects with AI help (see AI Use).
 - **Fixes found while testing:** letters such as ş, ğ and İ were missing in the fonts, some tweens kept running after a scene change, and some UI elements were not anchored so they slid on other screen sizes. All of these are fixed.
 
@@ -151,6 +150,7 @@ Status: Planned / Wireframed / In Unity / Done
   - the music and sound effects and the background, jar and hat images: Claude wrote small scripts that drew the images and synthesized the sounds. I kept only the finished PNG and WAV files in `Art/UI` and `Audio`,
   - setting up the scenes and prefabs,
   - the language option: the English / Turkish / Spanish translations and the language system (`Localization`, `LocalizedText`, `LanguageSelector`) were made with AI help.
+  - extra DOTween animations: after my classmates' feedback (more effects, more juice, more animations), AI helped me add extra DOTween animations and effects.
 - **README:** Claude made the guide (outline) for this README and I wrote it with its help.
 - **Not AI:** the game idea and the ideas I added came from me and my classmates' feedback. I chose the art style, the colours, the Cozy Spooky UI Kit and the fonts (Henny Penny and Fredoka) myself.
 
