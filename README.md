@@ -5,7 +5,7 @@
 Name: Feyza Ergün · Student No: 240404015 · GitHub: feyzaergun  
 Unity version: 6000.0.25f1  
 Figma board: [https://www.figma.com/design/ssoc25LJeQgRzFtGi2F2my/Untitled?node-id=0-1&p=f&t=uOKuieawVjg1plMO-0](https://www.figma.com/design/ssoc25LJeQgRzFtGi2F2my/Untitled?node-id=0-1&p=f&t=uOKuieawVjg1plMO-0)  
-Gameplay video: `Video/Feyza-Ergun-Gameplay.mp4`  
+Gameplay video: `Video/Feyza-Ergun-Gameplay.mp4` (will be added for the final submission on 24 Dec)  
 
 | Splash | Main Menu (TR) | Customize (TR) | Settings (ES) | Game |
 |:---:|:---:|:---:|:---:|:---:|
@@ -71,7 +71,7 @@ Mooncatcher is a single-player, portrait 2D arcade game set in a haunted graveya
         Music/    Music_SpookyWaltz
         SFX/      SFX_Click, SFX_Hover, SFX_Pop, SFX_Tick, SFX_Whoosh, SFX_Chime
     Docs/Screenshots/   README images
-    Video/              Feyza-Ergun-Gameplay.mp4
+    Video/              Feyza-Ergun-Gameplay.mp4 (added for the final submission on 24 Dec)
 
 - **Scenes in Build order:** `0 Splash` · `1 MainMenu` · `2 Game`
 - **Naming:** PascalCase, no spaces, no Turkish characters (e.g. `UI_Button_Pumpkin_Normal.png`, `SettingsController.cs`)
