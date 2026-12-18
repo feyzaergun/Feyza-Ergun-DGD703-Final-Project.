@@ -135,11 +135,17 @@ Status: Planned / Wireframed / In Unity / Done
 
 **What confused them:** one tester did not understand which falling things they had to avoid (skulls, ghosts and bats) and which ones to catch.
 
+**Fixes in short:**
+1. **Confusing hazards:** new "Catch the golden moons!" / "Avoid skulls, ghosts and bats!" banners at the start of the first night.
+2. **Not juicy enough:** more DOTween animations and effects on every screen.
+3. **Screen shake:** added as a juice effect and as an on/off option in Settings.
+4. **Boring character:** the jar can now be customized (containers, hats, stickers, moonlight colours).
+
 **What I changed after the test:**
 - **What to avoid (fix for the confusion above):** the first night now starts with two big banners, "Catch the golden moons!" and then "Avoid skulls, ghosts and bats!" (in English, Turkish and Spanish). The Splash tips also explain each item, bad items glow red and good ones glow gold.
 - **Screen shake and language selection:** I saw both in my classmates' projects and added them to Settings (screen shake on/off; English, Turkish and Spanish).
 - **Night / level system:** inspired by the level system I saw in Doruk's game. Each night needs more moons, things fall faster and the Math Spells get harder.
-- **Customization screen:** my own idea after the test. The jar is more fun when you can turn it into a basket, a tea glass or a pumpkin pail, and the new screen makes the UI richer. It also answers "more decoration" and "more panels".
+- **Customization screen:** my own idea after the test. When I played it again myself I felt the character (the moon jar) was too boring, because it always looked the same. The jar is more fun when you can turn it into a basket, a tea glass or a pumpkin pail, and the new screen makes the UI richer. It also answers "more decoration" and "more panels".
 - **More juice, effects and animations:** Sıla wanted more effects, Miraç found it not juicy enough and Enes & Batuhan wanted more animations, so I added more DOTween feedback everywhere (see the Juice List, rows 20–26).
 - **Music:** after Beyza's feedback I remade the music and sound effects with AI help (see AI Use).
 - **Fixes found while testing:** letters such as ş, ğ and İ were missing in the fonts, some tweens kept running after a scene change, and some UI elements were not anchored so they slid on other screen sizes. All of these are fixed.
