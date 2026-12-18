@@ -131,6 +131,8 @@ Status: Planned / Wireframed / In Unity / Done
 | Sıla | She liked the visuals a lot. | I should add more effects. |
 | Enes & Batuhan | They found it visually nice. | They wanted more animations, and I could add more panels and screens. |
 
+**Thanks to Miraç:** he also taught me how to use AI more effectively: how to write prompts that ask only for help with small additions, so that the AI does not build my project for me.
+
 **What confused them:** one tester did not understand which falling things they had to avoid (skulls, ghosts and bats) and which ones to catch.
 
 **What I changed after the test:**
